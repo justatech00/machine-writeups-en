@@ -9,6 +9,7 @@ Walkthroughs of vulnerable CTF machines — from reconnaissance to **root**. Eac
 | [🧟 The Walking Dead](walking-dead/) | DockerLabs | Easy | Web enum · Hidden source link · Webshell/RCE · Reverse shell · SUID python privesc |
 | [🌱 Grooti](grooti/) | DockerLabs | Medium | Web enum · MySQL guest · Password oracle · ZIP crack · SSH brute · Writable-cron privesc |
 | [🗄 Internal](internal/) | DockerLabs | Medium | vhost fuzzing · Command injection · WAF bypass · SSH brute · SUID binary privesc |
+| [🎰 Showtime](showtime/) | DockerLabs | Medium | SQLi (sqlmap) · Python RCE · Reverse shell · SSH brute · sudo/posh pivot · Writable root script privesc |
 
 * * *
 
