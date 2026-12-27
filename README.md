@@ -11,6 +11,7 @@ Walkthroughs of vulnerable CTF machines — from reconnaissance to **root**. Eac
 | [🗄 Internal](internal/) | DockerLabs | Medium | vhost fuzzing · Command injection · WAF bypass · SSH brute · SUID binary privesc |
 | [🎰 Showtime](showtime/) | DockerLabs | Medium | SQLi (sqlmap) · Python RCE · Reverse shell · SSH brute · sudo/posh pivot · Writable root script privesc |
 | [🎭 NoName](noname/) | Proving Grounds | Easy | Web fuzzing · Steganography · Command injection · Blacklist/base64 bypass · SUID find privesc |
+| [📁 File](file/) | DockerLabs | Hard | Anon FTP · `.phar` upload bypass · Webshell/RCE · suForce (su brute) · stegseek · sudo GTFOBins (awk/env) · Python library hijack |
 
 * * *
 
